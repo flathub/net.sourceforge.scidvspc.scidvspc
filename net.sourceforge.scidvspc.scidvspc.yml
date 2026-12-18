@@ -47,8 +47,8 @@ modules:
       - desktop-file-edit --set-key=Keywords --set-value="chess;games;" /app/share/applications/net.sourceforge.scidvspc.scidvspc.desktop
     sources:
       - type: archive
-        url: https://prdownloads.sourceforge.net/scidvspc/scid_vs_pc-4.27.tgz
-        sha256: 0e2bc2177c821e61b2a6cecf4d4d7129c746fa805e803fe7b4cb2df6b3abd135
+        url: https://prdownloads.sourceforge.net/scidvspc/scid_vs_pc-5.0.tgz
+        sha256: 1f03b35fb64928e3c40a427362a118cdbbef386dbe836eaa59824d8d0ad8ce34
       - type: file
         path: net.sourceforge.scidvspc.scidvspc.appdata.xml
       - type: file
